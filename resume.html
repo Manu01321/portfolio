@@ -49,7 +49,7 @@
        ========================================================================== */
     .top-action-bar {
       width: 100%;
-      max-width: 820px;
+      max-width: 210mm;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -138,10 +138,11 @@
        ========================================================================== */
     .resume-sheet {
       width: 100%;
-      max-width: 820px;
+      max-width: 210mm;
+      min-height: 297mm;
       background: #ffffff;
       color: #111827;
-      padding: 32px 42px;
+      padding: 10mm 12mm;
       border-radius: 4px;
       box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
       box-sizing: border-box;
@@ -339,6 +340,7 @@
         padding: 0 !important;
         max-width: 100% !important;
         width: 100% !important;
+        min-height: 0 !important;
       }
 
       .candidate-name {
@@ -386,6 +388,7 @@
     /* Responsive scaling for mobile view */
     @media screen and (max-width: 640px) {
       .resume-sheet {
+        min-height: auto;
         padding: 20px 16px;
       }
 
@@ -586,7 +589,7 @@
 
       <div class="edu-item">
         <div class="edu-header"> </div>
-        <div class="edu-college">Shree Channamallikarjuna PU College, Shikaripura, Shimoga</div>
+        <div class="edu-college"><strong>Shree Channamallikarjuna PU College, Shikaripura, Shimoga</strong></div>
       </div>
     </section>
 
