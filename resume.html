@@ -295,18 +295,21 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
+      gap: 12px;
       font-size: 0.8rem;
     }
 
     .edu-title {
       font-weight: 700;
       color: #111827;
+      flex-shrink: 0;
     }
 
     .edu-meta {
       font-weight: 500;
       color: #4b5563;
       font-size: 0.76rem;
+      text-align: right;
     }
 
     .edu-college {
@@ -366,7 +369,8 @@
       .tech-stack-row,
       .contact-line,
       .entry-subline,
-      .edu-college {
+      .edu-college,
+      .edu-meta {
         color: #111827 !important;
         font-size: 8.75pt !important;
         line-height: 1.33 !important;
@@ -410,6 +414,11 @@
       .edu-header {
         flex-direction: column;
         align-items: flex-start;
+        gap: 2px;
+      }
+
+      .edu-meta {
+        text-align: left;
       }
     }
   </style>
@@ -582,14 +591,13 @@
       <div class="edu-item">
         <div class="edu-header">
           <span class="edu-title">Bachelor of Computer Applications</span>
-        </div>
-        <div class="edu-college">Lal Bahadur Arts, Science and S.B. Solabanna Shetty Commerce College, Sagara, Karnataka
+          <span class="edu-meta">Lal Bahadur Arts, Science and S.B. Solabanna Shetty Commerce College, Sagara, Karnataka</span>
         </div>
       </div>
 
       <div class="edu-item">
         <div class="edu-header">
-          <span class="edu-college">Shree Channamallikarjuna PU College, Shikaripura, Shimoga</span>
+          <span class="edu-title">Shree Channamallikarjuna PU College, Shikaripura, Shimoga</span>
         </div>
       </div>
     </section>
